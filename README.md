@@ -76,7 +76,17 @@ npm install
 npm run build    # webpack bundles src/index.js -> extension.js
 ```
 
-Load the folder as a developer extension in **Settings → Roam Depot**.
+`extension.js` is committed, and the Tests workflow fails when it differs from a fresh build, so commit it
+after every change. `build.sh` is what Roam Depot runs.
+
+To load a build in Roam: **Settings → Roam Depot**, enable developer mode, then under Developer Extensions
+load this folder, or by URL (the link icon) the build on `main`:
+
+```
+https://raw.githubusercontent.com/sweenzor/roam-autopin/main/
+```
+
+Any branch or commit works in place of `main`.
 
 The pictures on this page are taken in Roam's desktop app by `test/real-roam/screenshots.mjs`. The
 **Screenshots** workflow (run by hand from the Actions tab) runs it, commits the pictures to `docs/images` and points this page at them. Run
