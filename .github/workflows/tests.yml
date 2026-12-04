@@ -1,0 +1,25 @@
+# Builds the extension the way Roam Depot does (build.sh) and fails when the committed extension.js
+# differs from it. extension.js is committed so a developer extension can be loaded by URL.
+name: Tests
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Build and check the committed extension.js is current
+        run: |
+          bash build.sh
+          git diff --exit-code -- extension.js || { echo "::error::extension.js is out of date: run npm run build and commit it."; exit 1; }

@@ -8,7 +8,7 @@ Forked from [mlava/workspaces](https://github.com/mlava/workspaces), stripped do
 
 ```
 npm install
-npm run build    # webpack bundles src/index.js -> extension.js (ES module)
+npm run build    # webpack bundles src/index.js -> extension.js (ES module, committed)
 ```
 
 ## Releasing
@@ -29,7 +29,7 @@ Without credentials the script uses the public help graph, to try the script out
 - `src/index.js` — Extension entry point. Exports `onload`/`onunload` lifecycle hooks expected by Roam's extension system.
 - `src/sidebar.js` — Core logic. A `MutationObserver` watches the DOM for new `.rm-sidebar-window` DIV elements, then calls `roamAlphaAPI.ui.rightSidebar.pinWindow()` on each one that isn't pinned.
 - `webpack.config.js` — Bundles to `extension.js` at repo root as an ES module.
-- `extension.js` — Build output (gitignored).
+- `extension.js` — Build output, committed next to README.md and CHANGELOG.md so a Roam Depot developer extension loads by URL: `https://raw.githubusercontent.com/sweenzor/roam-autopin/main/` (any branch or commit for `main`). The Tests workflow fails when it differs from `build.sh`'s output: rebuild and commit it with every change to `src/`.
 
 ## Key APIs
 
