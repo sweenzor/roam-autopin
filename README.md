@@ -4,7 +4,7 @@
 > it's collapsed or pinned, and whether the sidebar is open) and brings them all back when Roam starts,
 > without pinning anything. The Autopin extension will keep working, but there will be no further development.
 >
-> To switch, install **Persistent Sidebar** from Roam Depot and turn Autopin off in **Settings → Roam Depot**.
+> To switch, install **Persistent Sidebar** from Roam Depot and uninstall Autopin.
 > Windows Autopin already pinned stay pinned until you unpin them.
 
 <div align="center">
