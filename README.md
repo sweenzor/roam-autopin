@@ -1,3 +1,4 @@
+> [!IMPORTANT]
 > ### Autopin is superseded by [Persistent Sidebar](https://github.com/sweenzor/roam-persistent-sidebar)
 >
 > **Persistent Sidebar** is in Roam Depot. It saves every window in the right sidebar (its order, whether
