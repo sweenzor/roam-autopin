@@ -1,4 +1,11 @@
-> **Successor:** [Persistent Sidebar](https://github.com/sweenzor/roam-persistent-sidebar) saves every right-sidebar window (order, collapsed, pinned) and restores it when Roam starts, without pinning anything. New work happens there.
+> ### Autopin is superseded by [Persistent Sidebar](https://github.com/sweenzor/roam-persistent-sidebar)
+>
+> **Persistent Sidebar** is in Roam Depot. It saves every window in the right sidebar (its order, whether
+> it's collapsed or pinned, and whether the sidebar is open) and brings them all back when Roam starts,
+> without pinning anything. Autopin keeps working, but new work happens in Persistent Sidebar.
+>
+> To switch, install **Persistent Sidebar** from Roam Depot and turn Autopin off in **Settings → Roam Depot**.
+> Windows Autopin already pinned stay pinned until you unpin them.
 
 <div align="center">
 
