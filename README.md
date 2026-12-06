@@ -5,7 +5,7 @@
 > without pinning anything. The Autopin extension will keep working, but there will be no further development.
 >
 > To switch, install **Persistent Sidebar** from Roam Depot and uninstall Autopin.
-> Windows Autopin already pinned stay pinned until you unpin them.
+> Anything Autopin pinned stays pinned after that. Click its pin to undo it.
 
 <div align="center">
 
