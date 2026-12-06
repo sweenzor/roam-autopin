@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0 (2026-12-06)
+
+- The README now opens with a note that Autopin has been superseded by
+  [Persistent Sidebar](https://github.com/sweenzor/roam-persistent-sidebar), which is available in Roam Depot.
+  Autopin keeps working, but there will be no further development.
+- No change to what the extension does.
+
 ## 0.2.0 (2026-11-22)
 
 - Search windows are pinned too. Before, only pages, blocks, references and graph views were.
