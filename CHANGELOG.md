@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.3.0 (2026-12-06)
+## 0.2.1 (2026-12-06)
 
 - The README now opens with a note that Autopin has been superseded by
   [Persistent Sidebar](https://github.com/sweenzor/roam-persistent-sidebar), which is available in Roam Depot.
